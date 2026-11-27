@@ -1,0 +1,14 @@
+1. strace ./a.out
+
+2. strace -e brk,mmap ./a.out
+
+3. /proc - file system shaped API 
+Eg. cat /proc/<PID>/maps
+
+4. pgrep a.out instead of ps
+
+5. pmap <PID>
+
+6. pmap $(pidof a.out)
+
+Good Tip: To add breakpoints to your code - use getchar()

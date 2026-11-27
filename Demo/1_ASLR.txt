@@ -1,0 +1,9 @@
+./aslr -> normal gcc compiled
+./no_alsr -> gcc -no-pie
+
+System wide disable:
+cat /proc/sys/kernel/randomize_va_space 
+sudo sysctl -w kernel.randomize_va_space=0
+
+Disable for individual executable:
+setarch $(uname -m) -R ./a.out
